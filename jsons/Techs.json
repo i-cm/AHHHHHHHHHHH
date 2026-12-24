@@ -1,0 +1,17 @@
+[
+{
+		"columnNumber": 0,
+		"era": "Starting era",
+		"techCost": 5,
+		"buildingCost": 40,
+		"wonderCost": 185,
+		"techs": [
+			{
+				"name": "Start",
+				"row": 6,
+				"quote": "Agriculture but in a different name",
+    "uniques": ["[+1 Production, +1 Science]"]
+			}
+		]
+	},
+]
