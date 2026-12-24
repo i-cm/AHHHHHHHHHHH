@@ -1,7 +1,7 @@
 [
  {
   name: "Starter Pack (50% OFF)",
-  text: "If you buy the Starter Pack, you gain +100% science and production and +1 food",
+  text: "If you buy the Starter Pack, you gain +100% science, production and +1 food",
   choice: [
    {
     text: "$9.99",
