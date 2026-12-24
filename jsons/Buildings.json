@@ -33,5 +33,13 @@
   "uniques": ["Consumes [25] [Points]", "Limited to [999999999] per Civilization", "Gain [5] [Science] <for [10] turns>"],
   "science": 1,
   "cost": 0
+ },
+{
+  "name": "Starter Pack",
+  "requiredTech": "Points",
+  "uniques": ["Unavailable", "Unsellable", "[+100]% [Science]", "[+100]% [Production]", "[+1 Food]", "Gain [2] [Gold] <for 10 turns>"],
+  "science": 1,
+  "cost": 0,
+  "buildingType": "National Wonder"
  }
 ]
