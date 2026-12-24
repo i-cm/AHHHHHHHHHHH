@@ -1,0 +1,8 @@
+[
+{
+  "name": "Points",
+  "resourceType": "Strategic",
+  "revealedBy": "Points",
+  "unique": ["Stockpiled"]
+}
+]
