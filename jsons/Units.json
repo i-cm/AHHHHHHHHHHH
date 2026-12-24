@@ -3,7 +3,7 @@
         "name": "Settler",
         "unitType": "Civilian",
         "movement": 2,
-        "uniques": ["Founds a new city <by consuming this unit>","Requires at least [2] population"]
+        "uniques": ["Founds a new city <by consuming this unit>", "Requires at least [2] population", "Unbuildable"]
     },
     {
 		"name": "bro...",
