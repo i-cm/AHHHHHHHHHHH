@@ -14,4 +14,20 @@
 			}
 		]
 	},
+{
+		"columnNumber": 0,
+		"era": "Starting Era",
+		"techCost": 12,
+		"buildingCost": 40,
+		"wonderCost": 185,
+		"techs": [
+			{
+				"name": "Points",
+				"row": 6,
+				"quote": "A new resource! Hope this is useful!",
+    "uniques": ["[+1 Production, +1 Science]"],
+    "prerequisites": ["Start"]
+			}
+		]
+	},
 ]
