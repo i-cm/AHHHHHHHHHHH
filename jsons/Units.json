@@ -12,6 +12,7 @@
 		"strength": 1,
         "range": 1,
 		"rangedStrength": 1,
-		"attackSound": "shot"
+		"attackSound": "shot",
+  "uniques": ["Unbuildable"]
 	}
 ]
