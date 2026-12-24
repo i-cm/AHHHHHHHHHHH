@@ -1,14 +1,14 @@
 [
  {
-  name: "Starter Pack (50% OFF)",
-  text: "If you buy the Starter Pack, you gain +100% science, production and +1 food",
-  choice: [
+  "name": "Starter Pack (50% OFF)",
+  "text": "If you buy the Starter Pack, you gain +100% science, production and +1 food",
+  "choice": [
    {
-    text: "$9.99",
-    uniques: ["Gain a free [Starter Pack] [in capital]"]
+    "text": "$9.99",
+    "uniques": ["Gain a free [Starter Pack] [in capital]"]
    },
    {
-    text: "Cancel"
+    "text": "Cancel"
    }
   ]
  }
