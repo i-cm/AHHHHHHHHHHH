@@ -30,4 +30,20 @@
 			}
 		]
 	},
+{
+		"columnNumber": 2,
+		"era": "Starting Era",
+		"techCost": 150,
+		"buildingCost": 40,
+		"wonderCost": 185,
+		"techs": [
+			{
+				"name": "P2W and Lootboxes",
+				"row": 5,
+				"quote": "Imagine spending $1000 on a game",
+    "uniques": ["Provides [5] [Money]", "Triggers a [Starter Pack] event"],
+    "prerequisites": ["Points"]
+			}
+		]
+	},
 ]
