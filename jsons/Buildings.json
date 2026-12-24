@@ -37,7 +37,7 @@
 {
   "name": "Starter Pack",
   "requiredTech": "Points",
-  "uniques": ["Unavailable", "Unsellable", "[+100]% [Science]", "[+100]% [Production]", "[+1 Food]", "Gain [2] [Gold] <for 10 turns>"],
+  "uniques": ["Unavailable", "Unsellable", "[+100]% [Science]", "[+100]% [Production]", "[+1 Food]", "Gain [2] [Gold] <for 10 turns>", "Consumes [10] [Money]"],
   "science": 1,
   "cost": 0,
   "buildingType": "National Wonder"
