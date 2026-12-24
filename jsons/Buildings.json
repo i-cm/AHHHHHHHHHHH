@@ -4,6 +4,6 @@
   "name": "Points Generation",
   "cost": 15,
   "requiredTech": "Points",
-  "uniques": ["Triggers a global alert upon build start", "Triggers a global alert upon completion", "Provides [1] [Points] <for every [2] [food]>"]
+  "uniques": ["Triggers a global alert upon build start", "Triggers a global alert upon completion", "Provides [1] [Points] <for every [2] [Food]>"]
  }
 ]
