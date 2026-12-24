@@ -11,12 +11,26 @@
   "requiredTech": "Points",
   "uniques": ["Consumes [10] [Points]", "Limited to [999999999] per Civilization"],
   "production": 1,
-  "cost": 0
+  "cost": 0,
  },
 {
   "name": "More Science",
   "requiredTech": "Points",
   "uniques": ["Consumes [10] [Points]", "Limited to [999999999] per Civilization"],
+  "science": 1,
+  "cost": 0
+ },
+{
+  "name": "More Production 2",
+  "requiredTech": "Points",
+  "uniques": ["Consumes [25] [Points]", "Limited to [999999999] per Civilization"],
+  "production": 1,
+  "cost": 0
+ },
+{
+  "name": "More Science 2",
+  "requiredTech": "Points",
+  "uniques": ["Consumes [25] [Points]", "Limited to [999999999] per Civilization", "Gain [5] [Science] <for [10] turns>"],
   "science": 1,
   "cost": 0
  }
