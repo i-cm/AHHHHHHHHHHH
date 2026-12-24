@@ -6,13 +6,13 @@
         "uniques": ["Founds a new city <by consuming this unit>","Requires at least [2] population"]
     },
     {
-		"name": "Rifleman",
+		"name": "bro...",
 		"unitType": "Infantry",
-		"movement": 2,
-		"strength": 5,
-        "range": 2,
-		"rangedStrength": 7,
-		"cost": 40,
+		"movement": 1,
+		"strength": 1,
+        "range": 1,
+		"rangedStrength": 1,
+		"cost": 999999999,
 		"attackSound": "shot"
 	}
 ]
