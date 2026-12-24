@@ -9,14 +9,14 @@
 {
   "name": "More Production",
   "requiredTech": "Points",
-  "uniques": ["Costs [10] [Points]", "Limited to [999999999] per Civilization"],
+  "uniques": ["Consumes [10] [Points]", "Limited to [999999999] per Civilization"],
   "production": 1,
   "cost": 0
  },
 {
   "name": "More Science",
   "requiredTech": "Points",
-  "uniques": ["Costs [10] [Points]", "Limited to [999999999] per Civilization"],
+  "uniques": ["Consumes [10] [Points]", "Limited to [999999999] per Civilization"],
   "science": 1,
   "cost": 0
  }
