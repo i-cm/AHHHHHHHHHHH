@@ -4,5 +4,11 @@
   "resourceType": "Strategic",
   "revealedBy": "Points",
   "unique": ["Stockpiled"]
+},
+{
+  "name": "Money",
+  "resourceType": "Luxury",
+  "revealedBy": "P2W and Lootboxes",
+  "unique": ["Stockpiled"]
 }
 ]
