@@ -12,7 +12,6 @@
 		"strength": 1,
         "range": 1,
 		"rangedStrength": 1,
-		"cost": 999999999,
 		"attackSound": "shot"
 	}
 ]
