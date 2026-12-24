@@ -5,5 +5,19 @@
   "cost": 15,
   "requiredTech": "Points",
   "uniques": ["Triggers a global alert upon build start", "Triggers a global alert upon completion", "[+1 Gold] per [1] population [in all cities]", "Provides [1] [Points] <for every [1] [Gold]>"]
+ },
+{
+  "name": "More Production",
+  "requiredTech": "Points",
+  "uniques": ["Costs [10] [Points]", "Limited to [999999999] per Civilization"],
+  "production": 1,
+  "cost": 0
+ },
+{
+  "name": "More Science",
+  "requiredTech": "Points",
+  "uniques": ["Costs [10] [Points]", "Limited to [999999999] per Civilization"],
+  "science": 1,
+  "cost": 0
  }
 ]
