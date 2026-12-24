@@ -4,6 +4,6 @@
   "name": "Points Generation",
   "cost": 15,
   "requiredTech": "Points",
-  "uniques": ["Triggers a global alert upon build start", "Triggers a global alert upon completion", "Provides [1] [Points] <for every [1] [Gold]>"]
+  "uniques": ["Triggers a global alert upon build start", "Triggers a global alert upon completion", "[+1 Gold] per [1] population [in all cities]", "Provides [1] [Points] <for every [1] [Gold]>"]
  }
 ]
